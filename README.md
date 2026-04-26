@@ -1,12 +1,26 @@
-# Agriculture Yield Prediction System
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00bf72&height=200&section=header&text=AgriPredict&fontSize=70&fontAlignY=35&desc=Data-driven%20Agriculture%20Yield%20Prediction&descAlignY=55&descAlign=50" />
 
-## 1. Problem Statement
+  <a href="https://github.com/AbrarAli256/AgriPredict"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00BF72&center=true&vCenter=true&width=435&lines=Crop+Yield+Prediction;Market+Price+Forecasting;Pest+%26+Disease+Detection;Intelligent+Farm+Analytics" alt="Typing SVG" /></a>
+
+  <p align="center">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+    <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  </p>
+</div>
+
+---
+
+## 🌾 1. Problem Statement
 Agriculture is the backbone of many economies, yet farmers often face significant challenges due to unpredictable weather patterns, fluctuating market prices, and pest infestations. Lack of data-driven insights leads to suboptimal crop choices, inefficient resource usage, and financial losses. Traditional methods of farming rely heavily on intuition and historical norms, which are becoming less reliable due to climate change. There is a need for an integrated digital solution that empowers farmers with precise predictions and actionable intelligence.
 
-## 2. Introduction
+## 🚀 2. Introduction
 The **Agriculture Yield Prediction System** is a comprehensive web-based application designed to assist farmers and agricultural stakeholders. It leverages **Machine Learning (ML)** for predictive analytics, **Data Structures and Algorithms (DSA)** for efficient data processing, and modern web technologies to provide a seamless user experience. The system offers features like crop yield prediction, price forecasting, pest detection, and real-time network monitoring for farm connectivity.
 
-## 3. Objective
+## 🎯 3. Objective
 The primary objectives of this project are:
 *   To predict **Crop Yield** based on historical data, weather patterns, and soil quality.
 *   To forecast **Crop Prices** to help farmers decide the best time to sell.
@@ -15,7 +29,7 @@ The primary objectives of this project are:
 *   To demonstrate the practical application of **DSA** in optimizing system performance.
 *   To ensure robust **Networking** monitoring for deployed farm IoT devices.
 
-## 4. Project Scope
+## 🌍 4. Project Scope
 The scope of this project extends to:
 *   **District-wise Intelligence:** Tailored predictions for specific districts (e.g., Faisalabad, Lahore, Sargodha).
 *   **Market Analytics:** Analyzing trends for crops like Wheat, Rice, Cotton, Maize, and Sugarcane.
@@ -23,7 +37,7 @@ The scope of this project extends to:
 *   **Interactive Dashboard:** Visualizing data using charts and graphs.
 *   **System Optimization:** Implementing custom DSA (Linked Lists, Trees, Graphs) for specific backend tasks.
 
-## 5. Comparison with Other Agricultural Apps
+## ⚖️ 5. Comparison with Other Agricultural Apps
 
 | Feature | **This Project** | **Plantix (Example)** | **Traditional Methods** |
 | :--- | :--- | :--- | :--- |
@@ -33,7 +47,7 @@ The scope of this project extends to:
 | **Customization** | District-specific (Punjab focus) | Global | Local |
 | **Performance** | Optimized with Custom DSA | General Purpose | Slow |
 
-## 6. Backend Architecture & Files
+## ⚙️ 6. Backend Architecture & Files
 The backend is built using **Flask (Python)** and allows for modular development using Blueprints.
 
 ### Key Directories & Files:
@@ -51,7 +65,7 @@ The backend is built using **Flask (Python)** and allows for modular development
 *   **`utils/`**: Utility scripts.
     *   `dsa.py`: **Crucial file** containing all custom DSA implementations.
 
-## 7. Machine Learning (ML) Models
+## 🧠 7. Machine Learning (ML) Models
 The project uses **Scikit-Learn** and **Pandas** for predictive modeling. The training logic is located in `train_models.py` and `backend/ml_models/`.
 
 1.  **Crop Yield Model (`CropYieldModel`)**:
@@ -68,7 +82,7 @@ The project uses **Scikit-Learn** and **Pandas** for predictive modeling. The tr
     *   **Goal**: Classify crop diseases.
     *   **Status**: Structure implemented for deep learning integration (`.h5` save format).
 
-## 8. Data Structures & Algorithms (DSA)
+## 🧮 8. Data Structures & Algorithms (DSA)
 This project makes extensive usage of custom DSA implementations located in `backend/utils/dsa.py` to optimize various logical operations:
 
 *   **Doubly Linked List / Linked List**: Used for managing sequences of data where insertion/deletion efficiency is required.
@@ -83,7 +97,7 @@ This project makes extensive usage of custom DSA implementations located in `bac
 *   **Trees (Decision Tree)**: A manual implementation of a decision tree structure is used to demonstrate how the ML logic works under the hood.
 *   **KMP Algorithm (Knuth-Morris-Pratt)**: Used for efficient **String Pattern Matching** (e.g., searching within text logs or descriptions).
 
-## 9. Networking
+## 📡 9. Networking
 The system employs networking concepts in two main areas:
 
 1.  **Frontend-Backend Communication**:
@@ -97,7 +111,7 @@ The system employs networking concepts in two main areas:
     *   Tracks metrics like **Latency**, **Packet Loss**, and **ISP Performance**.
     *   Uses **BFS** to determine if a region is reachable from a central server.
 
-## 10. Frontend Architecture
+## 💻 10. Frontend Architecture
 The frontend is built with **React**, **Vite**, and **Tailwind CSS**.
 
 ### Key Areas:
@@ -106,7 +120,7 @@ The frontend is built with **React**, **Vite**, and **Tailwind CSS**.
 *   **`src/services/`**: logic for external communication (`api.ts`).
 *   **`src/contexts/`**: State management (e.g., `AuthContext` for user login state).
 
-## 11. Tech Stack & Justification
+## 🛠️ 11. Tech Stack & Justification
 
 ### **Backend: Python & Flask**
 *   **Why?** Python is the native language of AI/ML. Flask is lightweight, easy to extend, and integrates seamlessly with Scikit-learn models.
@@ -122,3 +136,7 @@ The frontend is built with **React**, **Vite**, and **Tailwind CSS**.
 
 ### **ML & Data: Pandas, Scikit-Learn**
 *   **Why?** Industry standards for data manipulation and classical machine learning algorithms.
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00bf72&height=100&section=footer" />
+</div>
