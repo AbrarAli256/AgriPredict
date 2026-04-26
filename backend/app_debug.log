@@ -1,0 +1,452 @@
+2026-01-07 23:32:30,180 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.5.40.242:5000
+2026-01-07 23:32:30,180 INFO: [33mPress CTRL+C to quit[0m
+2026-01-07 23:32:30,182 INFO:  * Restarting with stat
+2026-01-07 23:32:34,762 WARNING:  * Debugger is active!
+2026-01-07 23:32:34,763 INFO:  * Debugger PIN: 396-377-817
+2026-01-07 23:51:37,423 INFO: Requests: GET http://127.0.0.1:5000/api/auth/verify
+2026-01-07 23:51:37,427 INFO: 127.0.0.1 - - [07/Jan/2026 23:51:37] "[31m[1mGET /api/auth/verify HTTP/1.1[0m" 401 -
+2026-01-07 23:53:22,304 INFO: Requests: POST http://127.0.0.1:5000/api/auth/signup
+2026-01-07 23:53:22,311 INFO: Body: {'name': 'abrar', 'email': 'abrar@gmail.com', 'phone': '+03456172981', 'location': 'Punjab', 'city': 'RAHIM YAR KHAN', 'farmSize': '12', 'password': 'abrar123', 'confirmPassword': 'abrar123'}
+2026-01-07 23:53:22,634 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:22] "[35m[1mPOST /api/auth/signup HTTP/1.1[0m" 201 -
+2026-01-07 23:53:22,664 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:53:22,665 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:22] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:53:22,968 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:53:22,970 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:53:22,973 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:53:22,974 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:53:22,977 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:53:22,981 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:22] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:53:22,986 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:53:22,987 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:22] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:53:22,994 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:22] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:53:22,995 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:22] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:53:22,997 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:22] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:53:23,007 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:23] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:53:23,294 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:53:23,301 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:23] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:53:51,012 INFO: Requests: GET http://127.0.0.1:5000/api/weather/all?location=Islamabad
+2026-01-07 23:53:51,024 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:53:51,936 DEBUG: http://api.openweathermap.org:80 "GET /data/2.5/weather?q=Islamabad&appid=4362e90ccc4ef661fe66e943e2f81ecf&units=metric HTTP/1.1" 200 489
+2026-01-07 23:53:51,943 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:53:52,661 DEBUG: http://api.openweathermap.org:80 "GET /data/2.5/forecast?q=Islamabad&appid=4362e90ccc4ef661fe66e943e2f81ecf&units=metric HTTP/1.1" 200 15594
+2026-01-07 23:53:52,665 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:53:52,666 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:52] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:53:52,962 INFO: 127.0.0.1 - - [07/Jan/2026 23:53:52] "GET /api/weather/all?location=Islamabad HTTP/1.1" 200 -
+2026-01-07 23:54:04,279 INFO: Requests: GET http://127.0.0.1:5000/api/weather/all?location=rahim%20yar%20khan
+2026-01-07 23:54:04,283 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:54:04,941 DEBUG: http://api.openweathermap.org:80 "GET /data/2.5/weather?q=rahim+yar+khan&appid=4362e90ccc4ef661fe66e943e2f81ecf&units=metric HTTP/1.1" 404 40
+2026-01-07 23:54:04,943 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:54:05,848 DEBUG: http://api.openweathermap.org:80 "GET /data/2.5/forecast?q=rahim+yar+khan&appid=4362e90ccc4ef661fe66e943e2f81ecf&units=metric HTTP/1.1" 404 40
+2026-01-07 23:54:05,850 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:54:06,579 DEBUG: http://api.openweathermap.org:80 "GET /data/2.5/weather?q=rahim+yar+khan&appid=4362e90ccc4ef661fe66e943e2f81ecf&units=metric HTTP/1.1" 404 40
+2026-01-07 23:54:06,581 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:06] "GET /api/weather/all?location=rahim%20yar%20khan HTTP/1.1" 200 -
+2026-01-07 23:54:22,678 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:54:22,678 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:22] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:54:22,985 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:54:22,988 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:22] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:54:46,045 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:54:46,045 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:46] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:54:46,314 INFO: Requests: GET http://127.0.0.1:5000/api/market/top-gainers
+2026-01-07 23:54:46,329 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:46] "GET /api/market/top-gainers HTTP/1.1" 200 -
+2026-01-07 23:54:47,676 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:54:47,683 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:47] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:54:47,990 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:54:47,990 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:54:47,991 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:54:47,992 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:54:47,992 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:54:47,995 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:47] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:54:47,997 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:47] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:54:47,997 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:47] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:54:47,998 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:47] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:54:48,000 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:48] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:54:52,975 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:54:52,976 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:52] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:54:53,228 INFO: Requests: POST http://127.0.0.1:5000/api/admin/network/report
+2026-01-07 23:54:53,229 INFO: Body: {'latency': 320, 'region': 'Auto', 'isp': 'Auto', 'quality': 'Fair'}
+2026-01-07 23:54:53,231 ERROR: Unhandled Exception: 'Request' object has no attribute 'g'
+2026-01-07 23:54:53,235 ERROR: Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Agriculture-yield-prediction-main\backend\middleware\auth_middleware.py", line 34, in decorated
+    return f(*args, **kwargs)
+  File "D:\Agriculture-yield-prediction-main\backend\routes\admin.py", line 53, in report_network_metrics
+    user_id = request.g.current_user.id
+              ^^^^^^^^^
+AttributeError: 'Request' object has no attribute 'g'
+
+2026-01-07 23:54:53,237 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:53] "[35m[1mPOST /api/admin/network/report HTTP/1.1[0m" 500 -
+2026-01-07 23:54:53,297 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:54:53,303 INFO: 127.0.0.1 - - [07/Jan/2026 23:54:53] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:55:00,845 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/
+2026-01-07 23:55:00,847 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:00] "GET /api/advisory/ HTTP/1.1" 200 -
+2026-01-07 23:55:16,536 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:55:16,536 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:55:16,537 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:55:16,538 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:55:16,539 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:55:16,539 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:55:16,542 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:16] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:55:16,548 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:16] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:55:16,549 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:16] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:55:16,549 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:16] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:55:16,553 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:16] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:55:16,554 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:16] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:55:17,340 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:55:17,344 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:17] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:55:18,535 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/
+2026-01-07 23:55:18,538 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:18] "GET /api/advisory/ HTTP/1.1" 200 -
+2026-01-07 23:55:21,139 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:55:21,139 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:21] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:55:21,403 INFO: Requests: GET http://127.0.0.1:5000/api/market/top-gainers
+2026-01-07 23:55:21,443 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:21] "GET /api/market/top-gainers HTTP/1.1" 200 -
+2026-01-07 23:55:22,669 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:55:22,669 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:22] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:55:22,976 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:55:22,981 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:22] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:55:33,697 INFO: Requests: GET http://127.0.0.1:5000/api/auth/verify
+2026-01-07 23:55:33,701 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:33] "GET /api/auth/verify HTTP/1.1" 200 -
+2026-01-07 23:55:33,732 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:55:33,733 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:33] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:55:33,778 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:55:33,783 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:33] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:55:33,873 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:55:33,874 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:55:33,876 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:55:33,882 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:33] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:55:33,882 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:33] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:55:33,884 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:33] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:55:34,042 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:55:34,047 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:34] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:55:34,052 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:55:34,053 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:34] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:55:34,103 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:55:34,109 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:34] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:55:53,396 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:55:53,397 INFO: 127.0.0.1 - - [07/Jan/2026 23:55:53] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:56:10,055 INFO: Requests: POST http://127.0.0.1:5000/api/auth/login
+2026-01-07 23:56:10,055 INFO: Body: {'email': 'abrar@gmail.com', 'password': 'abrar123'}
+2026-01-07 23:56:10,371 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:10] "POST /api/auth/login HTTP/1.1" 200 -
+2026-01-07 23:56:10,701 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:56:10,702 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:56:10,702 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:56:10,703 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:10] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:56:10,703 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:56:10,704 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:56:10,704 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:56:10,711 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:10] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:56:10,713 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:10] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:56:10,714 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:10] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:56:10,715 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:10] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:56:10,716 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:10] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:56:11,023 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:56:11,023 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:11] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:56:11,025 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:56:11,028 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:11] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:56:14,323 INFO: Requests: GET http://127.0.0.1:5000/api/weather/all?location=Islamabad
+2026-01-07 23:56:14,326 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:56:17,408 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:56:17,415 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:17] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:56:17,715 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:56:17,716 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:56:17,716 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:56:17,718 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:56:17,720 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:17] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:56:17,721 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:17] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:56:17,721 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:17] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:56:17,722 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:17] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:56:17,743 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:56:17,748 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:17] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:56:19,331 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:19] "GET /api/weather/all?location=Islamabad HTTP/1.1" 200 -
+2026-01-07 23:56:41,398 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:56:41,398 INFO: 127.0.0.1 - - [07/Jan/2026 23:56:41] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:57:06,110 INFO: Requests: GET http://127.0.0.1:5000/api/weather/all?location=Islamabad
+2026-01-07 23:57:06,113 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:57:07,642 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:57:07,642 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:07] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:57:07,964 INFO: Requests: GET http://127.0.0.1:5000/api/market/top-gainers
+2026-01-07 23:57:07,977 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:07] "GET /api/market/top-gainers HTTP/1.1" 200 -
+2026-01-07 23:57:10,708 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:57:10,709 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:57:10,709 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:10] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:57:10,715 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:10] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:57:11,120 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:11] "GET /api/weather/all?location=Islamabad HTTP/1.1" 200 -
+2026-01-07 23:57:11,441 INFO: Requests: GET http://127.0.0.1:5000/api/weather/all?location=Islamabad
+2026-01-07 23:57:11,446 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:57:16,321 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:57:16,322 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:16] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:57:16,459 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:16] "GET /api/weather/all?location=Islamabad HTTP/1.1" 200 -
+2026-01-07 23:57:16,645 INFO: Requests: GET http://127.0.0.1:5000/api/market/top-gainers
+2026-01-07 23:57:16,657 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:16] "GET /api/market/top-gainers HTTP/1.1" 200 -
+2026-01-07 23:57:18,168 INFO: Requests: GET http://127.0.0.1:5000/api/weather/all?location=Islamabad
+2026-01-07 23:57:18,171 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:57:23,175 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:23] "GET /api/weather/all?location=Islamabad HTTP/1.1" 200 -
+2026-01-07 23:57:24,359 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/
+2026-01-07 23:57:24,361 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:24] "GET /api/advisory/ HTTP/1.1" 200 -
+2026-01-07 23:57:26,465 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/
+2026-01-07 23:57:26,467 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:26] "GET /api/advisory/ HTTP/1.1" 200 -
+2026-01-07 23:57:35,753 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=w
+2026-01-07 23:57:35,755 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:35] "GET /api/advisory/search?q=w HTTP/1.1" 200 -
+2026-01-07 23:57:36,230 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=wh
+2026-01-07 23:57:36,234 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:36] "GET /api/advisory/search?q=wh HTTP/1.1" 200 -
+2026-01-07 23:57:36,306 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=wha
+2026-01-07 23:57:36,310 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:36] "[33mGET /api/advisory/search?q=wha HTTP/1.1[0m" 404 -
+2026-01-07 23:57:38,039 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=wh
+2026-01-07 23:57:38,041 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:38] "GET /api/advisory/search?q=wh HTTP/1.1" 200 -
+2026-01-07 23:57:39,212 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=whw
+2026-01-07 23:57:39,217 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:39] "[33mGET /api/advisory/search?q=whw HTTP/1.1[0m" 404 -
+2026-01-07 23:57:39,475 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=whwa
+2026-01-07 23:57:39,479 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:39] "[33mGET /api/advisory/search?q=whwa HTTP/1.1[0m" 404 -
+2026-01-07 23:57:39,833 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=whw
+2026-01-07 23:57:39,835 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:39] "[33mGET /api/advisory/search?q=whw HTTP/1.1[0m" 404 -
+2026-01-07 23:57:40,390 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=wh
+2026-01-07 23:57:40,395 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:40] "GET /api/advisory/search?q=wh HTTP/1.1" 200 -
+2026-01-07 23:57:40,593 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/search?q=w
+2026-01-07 23:57:40,598 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:40] "GET /api/advisory/search?q=w HTTP/1.1" 200 -
+2026-01-07 23:57:40,656 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:57:40,657 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:40] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:57:45,908 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:57:45,912 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:45] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:57:47,506 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:57:47,507 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:57:47,507 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:57:47,508 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:57:47,509 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:57:47,513 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:57:47,517 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:47] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:57:47,519 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:47] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:57:47,519 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:47] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:57:47,520 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:47] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:57:47,525 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:47] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:57:47,526 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:47] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:57:48,327 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:57:48,331 INFO: 127.0.0.1 - - [07/Jan/2026 23:57:48] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:58:10,406 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:58:10,406 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:10] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:58:10,717 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:58:10,718 INFO: Requests: POST http://127.0.0.1:5000/api/admin/network/report
+2026-01-07 23:58:10,719 INFO: Body: {'latency': 7, 'region': 'Auto', 'isp': 'Auto', 'quality': 'Excellent'}
+2026-01-07 23:58:10,720 ERROR: Unhandled Exception: 'Request' object has no attribute 'g'
+2026-01-07 23:58:10,721 ERROR: Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Agriculture-yield-prediction-main\backend\middleware\auth_middleware.py", line 34, in decorated
+    return f(*args, **kwargs)
+  File "D:\Agriculture-yield-prediction-main\backend\routes\admin.py", line 53, in report_network_metrics
+    user_id = request.g.current_user.id
+              ^^^^^^^^^
+AttributeError: 'Request' object has no attribute 'g'
+
+2026-01-07 23:58:10,722 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:10] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:58:10,723 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:10] "[35m[1mPOST /api/admin/network/report HTTP/1.1[0m" 500 -
+2026-01-07 23:58:18,384 INFO: Requests: POST http://127.0.0.1:5000/api/farms/
+2026-01-07 23:58:18,384 INFO: Body: {'name': 'Abrar Farm', 'location': 'Default Location', 'size_acres': 6, 'soil_type': 'Loamy', 'irrigation_type': 'Flood', 'current_crop': 'Wheat', 'status': 'Active'}
+2026-01-07 23:58:18,406 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:18] "[35m[1mPOST /api/farms/ HTTP/1.1[0m" 201 -
+2026-01-07 23:58:18,646 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:58:18,650 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:18] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:58:29,553 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/
+2026-01-07 23:58:29,556 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:29] "GET /api/advisory/ HTTP/1.1" 200 -
+2026-01-07 23:58:31,070 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:58:31,071 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:58:31,071 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:58:31,071 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:58:31,072 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:58:31,073 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:58:31,076 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:31] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:58:31,078 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:31] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:58:31,078 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:31] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:58:31,079 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:31] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:58:31,085 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:31] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:58:31,085 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:31] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:58:31,881 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:58:31,886 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:31] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:58:40,108 INFO: Requests: GET http://127.0.0.1:5000/api/auth/verify
+2026-01-07 23:58:40,109 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/auth/verify HTTP/1.1" 200 -
+2026-01-07 23:58:40,231 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:58:40,231 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:58:40,261 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:58:40,264 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:58:40,270 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:58:40,272 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:58:40,275 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:58:40,277 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:58:40,281 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:58:40,283 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:58:40,447 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:58:40,450 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:58:40,541 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:58:40,542 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:58:40,570 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:58:40,576 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:40] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:58:41,399 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:58:41,400 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:41] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:58:43,206 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:58:43,212 INFO: 127.0.0.1 - - [07/Jan/2026 23:58:43] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:59:11,396 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:59:11,396 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:11] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:59:11,397 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-07 23:59:11,400 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:11] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-07 23:59:18,701 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:59:18,707 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:18] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:59:19,006 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:59:19,008 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:59:19,008 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:59:19,009 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:59:19,010 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:59:19,012 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:19] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:59:19,013 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:19] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:59:19,016 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:19] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:59:19,016 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:19] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:59:19,018 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:19] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:59:20,262 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:59:20,266 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:20] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:59:22,593 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/
+2026-01-07 23:59:22,596 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:22] "GET /api/advisory/ HTTP/1.1" 200 -
+2026-01-07 23:59:26,365 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:59:26,366 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:26] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:59:26,613 INFO: Requests: GET http://127.0.0.1:5000/api/market/top-gainers
+2026-01-07 23:59:26,625 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:26] "GET /api/market/top-gainers HTTP/1.1" 200 -
+2026-01-07 23:59:27,259 INFO: Requests: GET http://127.0.0.1:5000/api/weather/all?location=Islamabad
+2026-01-07 23:59:27,262 DEBUG: Starting new HTTP connection (1): api.openweathermap.org:80
+2026-01-07 23:59:32,276 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:32] "GET /api/weather/all?location=Islamabad HTTP/1.1" 200 -
+2026-01-07 23:59:32,326 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:59:32,327 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:59:32,327 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:59:32,328 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:59:32,330 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:59:32,334 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:32] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:59:32,337 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:32] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:59:32,338 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:32] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:59:32,338 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:32] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:59:32,339 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:32] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:59:32,586 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:59:32,592 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:32] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:59:33,237 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:59:33,242 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:33] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-07 23:59:34,643 INFO: Requests: GET http://127.0.0.1:5000/api/advisory/
+2026-01-07 23:59:34,646 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:34] "GET /api/advisory/ HTTP/1.1" 200 -
+2026-01-07 23:59:36,792 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:59:36,793 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:36] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:59:37,058 INFO: Requests: GET http://127.0.0.1:5000/api/market/top-gainers
+2026-01-07 23:59:37,074 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:37] "GET /api/market/top-gainers HTTP/1.1" 200 -
+2026-01-07 23:59:37,715 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-07 23:59:37,721 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:37] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-07 23:59:38,032 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-07 23:59:38,033 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-07 23:59:38,034 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-07 23:59:38,035 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-07 23:59:38,035 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-07 23:59:38,037 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:38] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-07 23:59:38,040 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:38] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-07 23:59:38,040 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:38] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-07 23:59:38,040 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:38] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-07 23:59:38,043 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:38] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-07 23:59:40,707 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-07 23:59:40,707 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:40] "GET /api/health HTTP/1.1" 200 -
+2026-01-07 23:59:58,739 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-07 23:59:58,742 INFO: 127.0.0.1 - - [07/Jan/2026 23:59:58] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-08 00:00:00,728 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-08 00:00:00,729 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-08 00:00:00,729 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-08 00:00:00,730 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-08 00:00:00,731 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-08 00:00:00,732 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-08 00:00:00,737 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:00] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-08 00:00:00,738 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:00] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-08 00:00:00,741 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:00] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-08 00:00:00,743 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:00] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-08 00:00:00,746 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:00] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-08 00:00:00,746 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:00] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-08 00:00:02,533 INFO: Requests: GET http://127.0.0.1:5000/api/farms/
+2026-01-08 00:00:02,537 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:02] "GET /api/farms/ HTTP/1.1" 200 -
+2026-01-08 00:00:04,126 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/stats
+2026-01-08 00:00:04,131 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:04] "GET /api/dashboard/stats HTTP/1.1" 200 -
+2026-01-08 00:00:04,431 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/alerts
+2026-01-08 00:00:04,432 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/predicted-yields
+2026-01-08 00:00:04,432 INFO: Requests: GET http://127.0.0.1:5000/api/predict/history
+2026-01-08 00:00:04,433 INFO: Requests: GET http://127.0.0.1:5000/api/market/prices
+2026-01-08 00:00:04,434 INFO: Requests: GET http://127.0.0.1:5000/api/dashboard/yield-trends
+2026-01-08 00:00:04,440 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:04] "GET /api/market/prices HTTP/1.1" 200 -
+2026-01-08 00:00:04,445 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:04] "GET /api/dashboard/alerts HTTP/1.1" 200 -
+2026-01-08 00:00:04,445 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:04] "GET /api/dashboard/yield-trends HTTP/1.1" 200 -
+2026-01-08 00:00:04,446 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:04] "GET /api/dashboard/predicted-yields HTTP/1.1" 200 -
+2026-01-08 00:00:04,447 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:04] "GET /api/predict/history HTTP/1.1" 200 -
+2026-01-08 00:00:12,938 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-08 00:00:12,940 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-08 00:00:12,941 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:12] "GET /api/health HTTP/1.1" 200 -
+2026-01-08 00:00:12,941 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:12] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-08 00:00:41,403 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-08 00:00:41,403 INFO: 127.0.0.1 - - [08/Jan/2026 00:00:41] "GET /api/health HTTP/1.1" 200 -
+2026-01-08 00:01:24,833 INFO: Requests: POST http://127.0.0.1:5000/api/auth/login
+2026-01-08 00:01:24,834 INFO: Body: {'email': 'admin@agri.com', 'password': 'admin123'}
+2026-01-08 00:01:25,121 INFO: 127.0.0.1 - - [08/Jan/2026 00:01:25] "POST /api/auth/login HTTP/1.1" 200 -
+2026-01-08 00:01:27,302 INFO: Requests: GET http://127.0.0.1:5000/api/users/
+2026-01-08 00:01:27,304 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-08 00:01:27,305 INFO: 127.0.0.1 - - [08/Jan/2026 00:01:27] "GET /api/health HTTP/1.1" 200 -
+2026-01-08 00:01:27,307 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-08 00:01:27,310 INFO: 127.0.0.1 - - [08/Jan/2026 00:01:27] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-08 00:01:27,313 INFO: 127.0.0.1 - - [08/Jan/2026 00:01:27] "GET /api/users/ HTTP/1.1" 200 -
+2026-01-08 00:01:27,542 INFO: Requests: GET http://127.0.0.1:5000/api/admin/connectivity-stats
+2026-01-08 00:01:27,559 INFO: 127.0.0.1 - - [08/Jan/2026 00:01:27] "GET /api/admin/connectivity-stats HTTP/1.1" 200 -
+2026-01-08 00:01:27,624 INFO: Requests: GET http://127.0.0.1:5000/api/admin/isp-performance
+2026-01-08 00:01:27,629 INFO: 127.0.0.1 - - [08/Jan/2026 00:01:27] "GET /api/admin/isp-performance HTTP/1.1" 200 -
+2026-01-08 00:01:27,871 INFO: Requests: GET http://127.0.0.1:5000/api/admin/system/health
+2026-01-08 00:01:27,874 INFO: 127.0.0.1 - - [08/Jan/2026 00:01:27] "GET /api/admin/system/health HTTP/1.1" 200 -
+2026-01-08 00:01:55,151 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-08 00:01:55,152 INFO: 127.0.0.1 - - [08/Jan/2026 00:01:55] "GET /api/health HTTP/1.1" 200 -
+2026-01-08 00:02:25,472 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-08 00:02:25,473 INFO: 127.0.0.1 - - [08/Jan/2026 00:02:25] "GET /api/health HTTP/1.1" 200 -
+2026-01-08 00:02:25,473 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-08 00:02:25,477 INFO: 127.0.0.1 - - [08/Jan/2026 00:02:25] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-08 00:02:55,148 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-08 00:02:55,149 INFO: 127.0.0.1 - - [08/Jan/2026 00:02:55] "GET /api/health HTTP/1.1" 200 -
+2026-01-08 00:03:15,743 INFO: Requests: GET http://127.0.0.1:5000/api/users/
+2026-01-08 00:03:23,850 INFO: Requests: GET http://127.0.0.1:5000/api/users/search?q=a
+2026-01-08 00:03:24,339 INFO: Requests: GET http://127.0.0.1:5000/api/users/search?q=ab
+2026-01-08 00:03:25,456 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-08 00:03:25,457 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:25] "GET /api/health HTTP/1.1" 200 -
+2026-01-08 00:03:25,459 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-08 00:03:25,462 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:25] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-08 00:03:25,768 INFO: Requests: POST http://127.0.0.1:5000/api/admin/network/report
+2026-01-08 00:03:25,768 INFO: Body: {'latency': 312, 'region': 'Auto', 'isp': 'Auto', 'quality': 'Fair'}
+2026-01-08 00:03:25,769 ERROR: Unhandled Exception: 'Request' object has no attribute 'g'
+2026-01-08 00:03:25,771 ERROR: Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Agriculture-yield-prediction-main\backend\middleware\auth_middleware.py", line 34, in decorated
+    return f(*args, **kwargs)
+  File "D:\Agriculture-yield-prediction-main\backend\routes\admin.py", line 53, in report_network_metrics
+    user_id = request.g.current_user.id
+              ^^^^^^^^^
+AttributeError: 'Request' object has no attribute 'g'
+
+2026-01-08 00:03:25,773 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:25] "[35m[1mPOST /api/admin/network/report HTTP/1.1[0m" 500 -
+2026-01-08 00:03:33,786 INFO: Requests: GET http://127.0.0.1:5000/api/admin/logs
+2026-01-08 00:03:59,172 INFO: Requests: GET http://127.0.0.1:5000/api/auth/verify
+2026-01-08 00:03:59,172 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:59] "GET /api/auth/verify HTTP/1.1" 200 -
+2026-01-08 00:03:59,237 INFO: Requests: GET http://127.0.0.1:5000/api/health
+2026-01-08 00:03:59,238 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:59] "GET /api/health HTTP/1.1" 200 -
+2026-01-08 00:03:59,272 INFO: Requests: GET http://127.0.0.1:5000/api/notifications/
+2026-01-08 00:03:59,275 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:59] "GET /api/notifications/ HTTP/1.1" 200 -
+2026-01-08 00:03:59,368 INFO: Requests: GET http://127.0.0.1:5000/api/users/
+2026-01-08 00:03:59,373 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:59] "GET /api/users/ HTTP/1.1" 200 -
+2026-01-08 00:03:59,387 INFO: Requests: GET http://127.0.0.1:5000/api/admin/connectivity-stats
+2026-01-08 00:03:59,392 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:59] "GET /api/admin/connectivity-stats HTTP/1.1" 200 -
+2026-01-08 00:03:59,418 INFO: Requests: GET http://127.0.0.1:5000/api/admin/isp-performance
+2026-01-08 00:03:59,423 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:59] "GET /api/admin/isp-performance HTTP/1.1" 200 -
+2026-01-08 00:03:59,538 INFO: Requests: GET http://127.0.0.1:5000/api/admin/system/health
+2026-01-08 00:03:59,542 INFO: 127.0.0.1 - - [08/Jan/2026 00:03:59] "GET /api/admin/system/health HTTP/1.1" 200 -
+2026-01-08 00:04:02,630 INFO: Requests: GET http://127.0.0.1:5000/api/users/
+2026-01-08 00:04:05,285 INFO: Requests: GET http://127.0.0.1:5000/api/admin/logs
